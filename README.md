@@ -1,2 +1,2 @@
 # bio-inspired-neural-architectures
-Evaluating Biological-Inspired Neural Architectures Against Strong Machine Learning Baselines
+Benchmarking Dendritic-Aware Neural Models Against Strong Baselines on Heterogeneous Structured Prediction Tasks
